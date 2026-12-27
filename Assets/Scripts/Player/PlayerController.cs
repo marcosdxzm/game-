@@ -34,8 +34,8 @@ public sealed class PlayerController : MonoBehaviour
 
     private void Update()
     {
-        float horizontal = Input.GetAxisRaw("Horizontal") + Input.GetAxisRaw("GamepadHorizontal");
-        float vertical = Input.GetAxisRaw("Vertical") + Input.GetAxisRaw("GamepadVertical");
+        float horizontal = Input.GetAxisRaw("Horizontal");
+        float vertical = Input.GetAxisRaw("Vertical");
         Vector3 input = new Vector3(horizontal, 0f, vertical);
         if (input.sqrMagnitude > 1f)
         {

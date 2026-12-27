@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: 7095733673bf49888de1cdae89a60cc0
+ModelImporter:
+  serializedVersion: 21200
+  m_ImportAnimation: 0
+  m_ImportBlendShapes: 0
+  m_ImportMaterials: 1
+  m_MaterialLocation: 0
+  m_MaterialName:
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_UseFileScale: 1
+  m_ReduceMemory: 0
+  m_UseFileUnits: 1
+  m_MeshCompression: 0
+  m_IsReadable: 0
+  m_KeepQuads: 0
+  m_AutoGenerateNormals: 1
+  m_AutoGenerateCollision: 1
+  m_SphereColliders: 0
+  m_CapsuleColliders: 0
+  m_GenerateCollidersForSkeletons: 0
+  m_ImportVisibility: 1
+  m_OptimizeMesh: 0
