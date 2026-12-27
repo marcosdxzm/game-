@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6192b5d4b7dcb66b8ef9ebd6a0217708, type: 3}
+  m_Name: LocalizationTable
+  m_EditorClassIdentifier:
+  entries:
+  - key: hud.wanted
+    value: 'Nivel de búsqueda: {0}/5'
+  - key: hud.heat
+    value: 'Calor: {0:0}'
+  - key: hud.money
+    value: 'Dinero: ${0}'
+  - key: hud.hotzones
+    value: 'Zonas calientes: {0}'
+  - key: hud.controls
+    value: 'WASD: mover | C: simular delito | X: alarma | V: simular CCTV | R: reiniciar búsqueda'
+  - key: hud.clothing
+    value: 'Ropa: {0}'
+  - key: hud.vehicle
+    value: 'Vehículo: {0} {1}'
+  - key: hud.weapon
+    value: 'Arma: {0}'
+  - key: radio.witness
+    value: 'Testigo: se ha reportado un delito.'
+  - key: radio.alarm
+    value: 'Alarma activada: posible delito reportado.'
+  - key: radio.cctv
+    value: 'CCTV: delito grabado en la zona.'
+  - key: radio.police.dispatch
+    value: 'Unidades policiales desplegadas. Nivel {0}.'
+  - key: radio.police.search
+    value: 'Buscar en la zona caliente.'
+  - key: radio.police.clear
+    value: 'La búsqueda ha terminado.'
+  - key: npc.witness
+    value: '¡Eso es un delito! Voy a avisar.'
+  - key: npc.flee
+    value: '¡Hay problemas, me voy!'
+  - key: npc.confront
+    value: '¡No te acerques!'
+  - key: mission.started
+    value: 'Misión iniciada: {0}'
+  - key: mission.completed
+    value: 'Misión completada: {0}'
