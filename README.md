@@ -27,7 +27,6 @@ Controles de demostración:
 
 - `WASD`: movimiento.
 - Ratón: cámara.
-- Gamepad: movimiento y cámara con los ejes configurados en `ProjectSettings/InputManager.asset`.
 - `C`: comete un delito y permite que los NPC que lo ven lo reporten.
 - `X`: activa la alarma de demostración.
 - `V`: simula una grabación CCTV.

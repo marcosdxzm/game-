@@ -21,8 +21,8 @@ public sealed class PlayerCameraRig : MonoBehaviour
             return;
         }
 
-        float lookHorizontal = Input.GetAxis("Mouse X") + Input.GetAxis("GamepadLookHorizontal") * 2.5f;
-        float lookVertical = Input.GetAxis("Mouse Y") + Input.GetAxis("GamepadLookVertical") * 2.5f;
+        float lookHorizontal = Input.GetAxis("Mouse X");
+        float lookVertical = Input.GetAxis("Mouse Y");
         yaw += lookHorizontal * sensitivity;
         pitch = Mathf.Clamp(pitch - lookVertical * sensitivity, -20f, 70f);
         Quaternion rotation = Quaternion.Euler(pitch, yaw, 0f);
