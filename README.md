@@ -35,6 +35,14 @@ Controles de demostración:
 
 El jugador inicial es una raíz vacía con `PlayerController`, sin modelo, nombre, género ni apariencia.
 
+## Ciudad incluida
+
+- `Assets/Models/City/joao_pessoa_1km.fbx`: área de **1000 × 1000 metros** de Tambaú, João Pessoa.
+- Generada desde datos abiertos de OpenStreetMap con **urban:EXPORT**; no es photogrammetry.
+- Incluye 201 edificios, 4 km de calles, terreno y agua.
+- `Assets/Scenes/City.unity`: vista aérea de la ciudad completa.
+- `Assets/Scenes/Main.unity`: ciudad integrada; el jugador inicia en `(0, 25, -450)`.
+
 ## Integrar tu personaje
 
 1. Crea un prefab con tu personaje y su Animator.

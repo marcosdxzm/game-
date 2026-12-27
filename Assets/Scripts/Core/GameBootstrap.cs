@@ -13,6 +13,8 @@ public sealed class GameBootstrap : MonoBehaviour
     [SerializeField, Min(0)] private int npcCount = 12;
     [SerializeField] private bool createEmptyPlayerRoot = true;
     [SerializeField] private bool createNpcDebugVisuals = true;
+    [SerializeField] private bool useDefaultPlayerStart = true;
+    [SerializeField] private Vector3 defaultPlayerStart = new Vector3(0f, 25f, -450f);
 
     private CrimeAlarm crimeAlarm;
     private CctvCamera cctvCamera;
@@ -114,6 +116,11 @@ public sealed class GameBootstrap : MonoBehaviour
         if (playerController == null)
         {
             return;
+        }
+
+        if (useDefaultPlayerStart)
+        {
+            playerController.transform.position = defaultPlayerStart;
         }
 
         Camera camera = Camera.main != null ? Camera.main : FindFirstObjectByType<Camera>();
